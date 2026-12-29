@@ -1,0 +1,252 @@
+export const enCourse = {
+  id: 'en-ru',
+  title: 'Английский с нуля',
+  units: [
+    {
+      id: 'basics',
+      title: 'Основы',
+      lessons: [
+        {
+          id: 'greetings',
+          title: 'Приветствия',
+          exercises: [
+            {
+              id: 'greetings-1',
+              type: 'choice',
+              prompt: 'Как по-английски «Привет»?',
+              options: ['Hello', 'Goodbye', 'Thanks', 'Sorry'],
+              answer: 0,
+            },
+            {
+              id: 'greetings-2',
+              type: 'choice',
+              prompt: 'Что означает «Goodbye»?',
+              options: ['Привет', 'Пока', 'Спасибо', 'Да'],
+              answer: 1,
+            },
+            {
+              id: 'greetings-3',
+              type: 'translate',
+              prompt: 'Переведите: «Доброе утро»',
+              answers: ['Good morning'],
+            },
+            {
+              id: 'greetings-4',
+              type: 'order',
+              prompt: 'Соберите фразу: «Привет, как дела?»',
+              words: ['you', 'Hello', 'are', 'how'],
+              answer: 'Hello how are you',
+            },
+            {
+              id: 'greetings-5',
+              type: 'translate',
+              prompt: 'Переведите: «До свидания»',
+              answers: ['Goodbye', 'Bye'],
+            },
+          ],
+        },
+        {
+          id: 'people',
+          title: 'Люди и местоимения',
+          exercises: [
+            {
+              id: 'people-1',
+              type: 'choice',
+              prompt: 'Местоимение "She" означает…',
+              options: ['Она', 'Он', 'Они', 'Мы'],
+              answer: 0,
+            },
+            {
+              id: 'people-2',
+              type: 'translate',
+              prompt: 'Переведите: «Я студент»',
+              answers: ['I am a student', "I'm a student"],
+            },
+            {
+              id: 'people-3',
+              type: 'order',
+              prompt: 'Соберите предложение: «Она учитель»',
+              words: ['is', 'She', 'a', 'teacher'],
+              answer: 'She is a teacher',
+            },
+            {
+              id: 'people-4',
+              type: 'choice',
+              prompt: 'Местоимение "They" означает…',
+              options: ['Они', 'Она', 'Вы', 'Он'],
+              answer: 0,
+            },
+            {
+              id: 'people-5',
+              type: 'translate',
+              prompt: 'Переведите: «Мы дома»',
+              answers: ['We are at home', "We're at home"],
+            },
+          ],
+        },
+        {
+          id: 'tobe',
+          title: 'Глагол to be',
+          exercises: [
+            {
+              id: 'tobe-1',
+              type: 'choice',
+              prompt: 'Выберите пропуск: I ___ happy',
+              options: ['am', 'is', 'are', 'be'],
+              answer: 0,
+            },
+            {
+              id: 'tobe-2',
+              type: 'choice',
+              prompt: 'Выберите пропуск: She ___ a doctor',
+              options: ['am', 'are', 'is', 'be'],
+              answer: 2,
+            },
+            {
+              id: 'tobe-3',
+              type: 'translate',
+              prompt: 'Переведите: «Они дома»',
+              answers: ['They are at home', "They're at home"],
+            },
+            {
+              id: 'tobe-4',
+              type: 'order',
+              prompt: 'Соберите предложение: «Мы счастливы»',
+              words: ['happy', 'We', 'are'],
+              answer: 'We are happy',
+            },
+            {
+              id: 'tobe-5',
+              type: 'translate',
+              prompt: 'Переведите: «Ты устал?»',
+              answers: ['Are you tired'],
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: 'everyday',
+      title: 'Повседневное',
+      lessons: [
+        {
+          id: 'food',
+          title: 'Еда и напитки',
+          exercises: [
+            {
+              id: 'food-1',
+              type: 'choice',
+              prompt: '"Water" — это…',
+              options: ['вода', 'хлеб', 'молоко', 'чай'],
+              answer: 0,
+            },
+            {
+              id: 'food-2',
+              type: 'translate',
+              prompt: 'Переведите: «Я пью кофе»',
+              answers: ['I drink coffee', 'I am drinking coffee', "I'm drinking coffee"],
+            },
+            {
+              id: 'food-3',
+              type: 'order',
+              prompt: 'Соберите предложение: «Он ест яблоко»',
+              words: ['apple', 'He', 'an', 'eats'],
+              answer: 'He eats an apple',
+            },
+            {
+              id: 'food-4',
+              type: 'choice',
+              prompt: '"Bread" — это…',
+              options: ['хлеб', 'сыр', 'рис', 'суп'],
+              answer: 0,
+            },
+            {
+              id: 'food-5',
+              type: 'translate',
+              prompt: 'Переведите: «Чай, пожалуйста»',
+              answers: ['Tea please'],
+            },
+          ],
+        },
+        {
+          id: 'family',
+          title: 'Семья',
+          exercises: [
+            {
+              id: 'family-1',
+              type: 'choice',
+              prompt: '"Mother" — это…',
+              options: ['мама', 'сестра', 'бабушка', 'дочь'],
+              answer: 0,
+            },
+            {
+              id: 'family-2',
+              type: 'translate',
+              prompt: 'Переведите: «У меня есть брат»',
+              answers: ['I have a brother', 'I have got a brother'],
+            },
+            {
+              id: 'family-3',
+              type: 'order',
+              prompt: 'Соберите предложение: «Это моя сестра»',
+              words: ['sister', 'This', 'my', 'is'],
+              answer: 'This is my sister',
+            },
+            {
+              id: 'family-4',
+              type: 'choice',
+              prompt: '"Father" — это…',
+              options: ['папа', 'дедушка', 'дядя', 'сын'],
+              answer: 0,
+            },
+            {
+              id: 'family-5',
+              type: 'translate',
+              prompt: 'Переведите: «У неё есть кошка»',
+              answers: ['She has a cat', 'She has got a cat', "She's got a cat"],
+            },
+          ],
+        },
+        {
+          id: 'home',
+          title: 'Дом',
+          exercises: [
+            {
+              id: 'home-1',
+              type: 'choice',
+              prompt: '"House" — это…',
+              options: ['дом', 'квартира', 'комната', 'сад'],
+              answer: 0,
+            },
+            {
+              id: 'home-2',
+              type: 'translate',
+              prompt: 'Переведите: «Я живу в Москве»',
+              answers: ['I live in Moscow'],
+            },
+            {
+              id: 'home-3',
+              type: 'order',
+              prompt: 'Соберите предложение: «Это наш дом»',
+              words: ['house', 'This', 'our', 'is'],
+              answer: 'This is our house',
+            },
+            {
+              id: 'home-4',
+              type: 'translate',
+              prompt: 'Переведите: «Где мой телефон?»',
+              answers: ['Where is my phone', "Where's my phone"],
+            },
+            {
+              id: 'home-5',
+              type: 'choice',
+              prompt: 'Выберите перевод: "Our house is big"',
+              options: ['Наш дом большой', 'Её дом большой', 'Наш сад большой', 'Это наш дом'],
+              answer: 0,
+            },
+          ],
+        },
+      ],
+    },
+  ],
+};
